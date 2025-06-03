@@ -24,4 +24,4 @@ If the Button labeled "Add NetworkObject" is clicked, some more options will app
 
 [[Pasted image 20250603140912.png]]
 
-A [NetworkObject](https://docs-multiplayer.unity3d.com/netcode/current/basics/networkobject/) Component is automatically added. You can then add or remove some more components through this menu such as a [NetworkTransform](https://docs-multiplayer.unity3d.com/netcode/current/components/networktransform/) or a [NetworkInteractable]([[NetworkInteractable]]).
+A [NetworkObject](https://docs-multiplayer.unity3d.com/netcode/current/basics/networkobject/) Component is automatically added. You can then add or remove some more components through this menu such as a [NetworkTransform](https://docs-multiplayer.unity3d.com/netcode/current/components/networktransform/) or a [NetworkInteractable](Components#NetworkInteractable).
