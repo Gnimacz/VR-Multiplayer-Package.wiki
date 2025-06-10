@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Components.md",
+                "file": "Installation.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Components"
+              "title": "Installation"
             }
           },
           {
@@ -211,21 +211,23 @@
   },
   "active": "8877cb972027e778",
   "lastOpenFiles": [
+    "Pasted image 20250611000154.png",
     "Pasted image 20250603144127.png",
+    "unity-toolbar-image.png",
+    "Pasted image 20250603135811.png",
+    "Pasted image 20250603140821.png",
+    "Pasted image 20250603140912.png",
     "Pasted image 20250603143938.png",
-    "Feature overview.md",
+    "Installation.md",
+    "Pasted image 20250611000108.png",
     "Components.md",
+    "Feature overview.md",
     "[[NetworkInteractable]].md",
     "Home.md",
     "_Footer.md",
     "Untitled",
     "Components",
-    "Pasted image 20250603140912.png",
-    "Pasted image 20250603140821.png",
-    "Pasted image 20250603135811.png",
     "image.png",
-    "Installation.md",
-    "unity-toolbar-image.png",
     "image-1.png",
     "SophiesSafecrackingSimulator_Windows_1_22/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
     "SophiesSafecrackingSimulator_Windows_1_22/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",

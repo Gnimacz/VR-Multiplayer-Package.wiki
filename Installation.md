@@ -23,5 +23,6 @@ https://github.com/Gnimacz/VR-Multiplayer-Package.git?path=Packages/com.gnimacz.
 ```
 
 Once the package has been installed you can go to the samples page in the package manager to import an example on how to use the package to quickly set up multiplayer in your game.
+![[Pasted image 20250611000154.png]]
 > [!NOTE]
 > After installing, if you are not using the VR template project. Please import the starter assets sample from the XR interaction toolkit package
