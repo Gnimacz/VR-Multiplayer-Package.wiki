@@ -1,11 +1,15 @@
 ## Installation through the package manager
-The easiest way to install the package is by opening the unity package manager
+The easiest way to install the package is by opening the unity package manager and pasting
 ```
 https://github.com/Gnimacz/VR-Multiplayer-Package.git?path=Packages/com.gnimacz.vrmultiplayer
 ```
 into the unity package manager and it will install itself.
 
-**PLEASE MAKE SURE YOU HAVE THE TEXT MESH PRO ESSENTIALS INSTALLED BEFORE OPENING THE EXAMPLE THAT IS INCLUDED IN THE PACKAGE**
+> [!Warning]
+> Please make sure you have the text mesh pro essentials installed before opening the example that is included in the package
+
+> [!NOTE]
+> After installing, if you are not using the VR template project. Please import the starter assets sample from the XR interaction toolkit package
 
 ---
 # Installation Instructions
@@ -19,3 +23,5 @@ https://github.com/Gnimacz/VR-Multiplayer-Package.git?path=Packages/com.gnimacz.
 ```
 
 Once the package has been installed you can go to the samples page in the package manager to import an example on how to use the package to quickly set up multiplayer in your game.
+> [!NOTE]
+> After installing, if you are not using the VR template project. Please import the starter assets sample from the XR interaction toolkit package
